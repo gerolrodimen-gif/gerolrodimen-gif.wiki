@@ -1,0 +1,1 @@
+Si guardas los cambios, entonces el resultado de la estructura de tu wiki lucirá de la siguiente manera.
